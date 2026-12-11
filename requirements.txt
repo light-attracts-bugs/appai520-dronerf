@@ -1,0 +1,8 @@
+# DroneRF course project (APPAI 520) - Python 3.14
+# Main libraries used by extract_features.py and the notebooks.
+# Install with:  pip install -r requirements.txt
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+scikit-learn==1.9.1      # also installs scipy, joblib and threadpoolctl
+ipykernel==7.4.0         # lets VS Code / Jupyter run the notebooks with this environment

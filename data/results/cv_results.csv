@@ -1,0 +1,13 @@
+task,model,CV macro F1,± SD,best settings
+2-class,Majority baseline,0.4498319590856904,0.0038930496090782115,{}
+2-class,k-NN,0.9963436368182785,0.0018439249589468423,"{'knn__n_neighbors': 3, 'knn__weights': 'uniform', 'pca__n_components': 50}"
+2-class,Logistic regression,0.9963626382826574,0.0033265980908351086,{'lr__C': 10}
+2-class,Random forest,0.9944374811403869,0.003604119715630144,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 5}"
+4-class,Majority baseline,0.13506122448979593,0.0041472280149814035,{}
+4-class,k-NN,0.9532747501220793,0.013512575526778876,"{'knn__n_neighbors': 1, 'knn__weights': 'uniform', 'pca__n_components': 50}"
+4-class,Logistic regression,0.9723873451664863,0.016753196187860496,{'lr__C': 10}
+4-class,Random forest,0.9650039703835607,0.02233615507682684,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1}"
+10-class,Majority baseline,0.030830564784053154,0.00212624584717608,{}
+10-class,k-NN,0.7090417976559042,0.04358754672752316,"{'knn__n_neighbors': 1, 'knn__weights': 'uniform', 'pca__n_components': 50}"
+10-class,Logistic regression,0.8782119906476111,0.028664162924904524,{'lr__C': 100}
+10-class,Random forest,0.837826017716166,0.0455586860070786,"{'max_depth': None, 'max_features': 0.1, 'min_samples_leaf': 1}"

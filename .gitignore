@@ -1,0 +1,9 @@
+# Raw DroneRF data (~40 GB) is not redistributed; see README for the download link
+data/DroneRF/
+data/*.zip
+# Per-file cache written by extract_features.py
+data/features/cache/
+# Python and Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
