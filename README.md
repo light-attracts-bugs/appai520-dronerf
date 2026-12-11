@@ -87,7 +87,7 @@ The notebooks can be run in VS Code (with the Jupyter extension, using the `.ven
 
    The full run reads all 454 CSV files (about 40 GB) and takes roughly 40 minutes with 8 parallel workers. It caches each file's result in `data/features/cache/`, so it can be stopped and restarted without losing progress. Use `--workers N` to change the number of parallel processes.
 
-**Step 2: Exploratory data analysis.** Open `dronerf_eda.ipynb` and run all cells. It checks data quality, makes the segment-level train/test split (saved to `data/features/split.csv`), and creates the EDA figures. Section 3.2 reads four raw CSV files for the signal plots, so it needs the raw data in `data/DroneRF/`.
+**Step 2: Exploratory data analysis.** Open `dronerf_eda.ipynb` and run all cells. It checks data quality, makes the segment-level train/test split (saved to `data/features/split.csv`), and creates the EDA figures. Section 3.2 reads four raw CSV files for the signal plots, so it needs the raw data in `data/DroneRF/`. Without the raw data, the notebook skips the file inventory and those plots (their saved figures are already in `figures/`) and runs everything else from the included feature tables.
 
 **Step 3: Modeling and evaluation.** Open `dronerf_modeling.ipynb` and run all cells (about 5–10 minutes). It uses only the files in `data/features/`.
 
